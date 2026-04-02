@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse all Sri Lankan groceries by category." />
+  <title>Products | Kaveesha Stores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-background text-on-surface font-body">
+  <nav class="fixed top-0 w-full z-40 glass-nav bg-white/75 border-b border-emerald-900/5">
+    <div class="max-w-screen-2xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-headline font-extrabold text-xl md:text-2xl text-emerald-900">Kaveesha Stores</a>
+      <div class="hidden md:flex items-center gap-6 font-semibold text-zinc-700">
+        <a href="index.html" class="hover:text-emerald-700">Home</a>
+        <a href="products.html" class="text-emerald-800">Products</a>
+        <a href="contact.html" class="hover:text-emerald-700">Contact</a>
+      </div>
+      <a href="cart.html" class="relative p-2 rounded-full hover:bg-emerald-100 transition-colors" aria-label="View cart">
+        <span class="material-symbols-outlined">shopping_cart</span>
+        <span data-cart-count class="cart-badge">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="pt-24 max-w-screen-2xl mx-auto px-4 md:px-6 pb-24 md:pb-12">
+    <section class="mb-8" data-reveal>
+      <div class="hero-shell rounded-[2rem] p-6 md:p-10 overflow-hidden relative">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <p class="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-4 py-1.5 text-sm font-semibold text-emerald-800">Fresh cards • Easy shopping</p>
+            <h1 class="font-headline text-4xl md:text-5xl font-extrabold mt-4">All Grocery Items</h1>
+            <p class="text-zinc-600 mt-3 max-w-2xl">Browse Sri Lankan grocery items by card, tap Add to Cart, and shop by category.</p>
+          </div>
+          <div class="rounded-[1.5rem] overflow-hidden editorial-shadow h-56 md:h-64">
+            <img src="https://images.pexels.com/photos/2253533/pexels-photo-2253533.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Grocery basket" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://picsum.photos/seed/kaveeshaproducts/1400/900';" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-reveal>
+      <div id="productFilters" class="flex flex-wrap gap-2 mb-6">
+        <button type="button" class="px-4 py-2 rounded-full border bg-emerald-700 text-white border-emerald-700">All</button>
+        <button type="button" class="px-4 py-2 rounded-full border bg-white text-zinc-700 border-emerald-100">Rice</button>
+        <button type="button" class="px-4 py-2 rounded-full border bg-white text-zinc-700 border-emerald-100">Dry Fish</button>
+        <button type="button" class="px-4 py-2 rounded-full border bg-white text-zinc-700 border-emerald-100">Spices</button>
+        <button type="button" class="px-4 py-2 rounded-full border bg-white text-zinc-700 border-emerald-100">Household</button>
+      </div>
+
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1586201375761-83865001e31b?auto=format&fit=crop&w=900&q=80" alt="Red Rice" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/redrice/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Red Rice</h3>
+            <p class="product-meta">1kg • Rice</p>
+            <p class="product-price">Rs. 280.00</p>
+            <button class="add-cart-btn" data-add-cart="rice-red" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1604908177453-7462950a6a3b?auto=format&fit=crop&w=900&q=80" alt="Dry Fish Sprats" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/dryfish/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Dry Fish Sprats</h3>
+            <p class="product-meta">250g • Dry Fish</p>
+            <p class="product-price">Rs. 620.00</p>
+            <button class="add-cart-btn" data-add-cart="dryfish-sprats" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=900&q=80" alt="Curry Powder" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/spices/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Curry Powder</h3>
+            <p class="product-meta">100g • Spices</p>
+            <p class="product-price">Rs. 180.00</p>
+            <button class="add-cart-btn" data-add-cart="spice-curry" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=900&q=80" alt="Laundry Soap" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/household/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Laundry Soap</h3>
+            <p class="product-meta">Pack • Household</p>
+            <p class="product-price">Rs. 220.00</p>
+            <button class="add-cart-btn" data-add-cart="soap" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e6?auto=format&fit=crop&w=900&q=80" alt="Mysore Dhal" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/dhal/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Mysore Dhal</h3>
+            <p class="product-meta">500g • Dhal</p>
+            <p class="product-price">Rs. 340.00</p>
+            <button class="add-cart-btn" data-add-cart="dhal-mysore" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=80" alt="Marie Biscuits" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/biscuits/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Marie Biscuits</h3>
+            <p class="product-meta">Pack • Biscuits</p>
+            <p class="product-price">Rs. 160.00</p>
+            <button class="add-cart-btn" data-add-cart="biscuit-marie" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd5bba3f?auto=format&fit=crop&w=900&q=80" alt="Orange Fruit Juice" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/juice/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Orange Fruit Juice</h3>
+            <p class="product-meta">1L • Drinks</p>
+            <p class="product-price">Rs. 420.00</p>
+            <button class="add-cart-btn" data-add-cart="juice-orange" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80" alt="Drinking Water" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/water/1200/800';" />
+          <div class="product-card-body">
+            <h3 class="font-headline text-lg font-bold">Drinking Water</h3>
+            <p class="product-meta">1L • Drinks</p>
+            <p class="product-price">Rs. 90.00</p>
+            <button class="add-cart-btn" data-add-cart="water-bottle" type="button">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[94%] glass-nav bg-white/90 rounded-full px-5 py-3 editorial-shadow z-50 flex justify-between">
+    <a href="index.html" class="mobile-nav-item"><span class="material-symbols-outlined">home</span><span>Home</span></a>
+    <a href="products.html" class="mobile-nav-item active"><span class="material-symbols-outlined">storefront</span><span>Products</span></a>
+    <a href="cart.html" class="mobile-nav-item"><span class="material-symbols-outlined">shopping_cart</span><span>Cart</span></a>
+    <a href="contact.html" class="mobile-nav-item"><span class="material-symbols-outlined">call</span><span>Contact</span></a>
+  </div>
+</body>
+</html>

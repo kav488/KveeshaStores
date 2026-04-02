@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Checkout your grocery order from Kaveesha Stores." />
+  <title>Checkout | Kaveesha Stores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-background text-on-surface font-body">
+  <nav class="fixed top-0 w-full z-40 glass-nav bg-white/75 border-b border-emerald-900/5">
+    <div class="max-w-screen-2xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-headline font-extrabold text-xl md:text-2xl text-emerald-900">Kaveesha Stores</a>
+      <div class="hidden md:flex items-center gap-6 font-semibold text-zinc-700">
+        <a href="index.html" class="hover:text-emerald-700">Home</a>
+        <a href="products.html" class="hover:text-emerald-700">Products</a>
+        <a href="contact.html" class="hover:text-emerald-700">Contact</a>
+      </div>
+      <a href="cart.html" class="relative p-2 rounded-full hover:bg-emerald-100 transition-colors" aria-label="View cart">
+        <span class="material-symbols-outlined">shopping_cart</span>
+        <span data-cart-count class="cart-badge">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="pt-24 max-w-screen-2xl mx-auto px-4 md:px-6 pb-24 md:pb-12">
+    <section class="mb-8" data-reveal>
+      <h1 class="font-headline text-4xl md:text-5xl font-extrabold">Checkout</h1>
+      <p class="text-zinc-600 mt-2">Enter delivery details, choose payment, and confirm your order.</p>
+    </section>
+
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6" data-reveal>
+      <form id="checkoutForm" class="lg:col-span-8 rounded-3xl bg-white p-6 md:p-8 editorial-shadow space-y-5">
+        <h2 class="font-headline text-2xl font-bold">Customer Details</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="font-semibold text-sm" for="customerName">Full Name</label>
+            <input id="customerName" name="customerName" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" type="text" required />
+          </div>
+          <div>
+            <label class="font-semibold text-sm" for="customerPhone">Phone</label>
+            <input id="customerPhone" name="customerPhone" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" type="tel" required />
+          </div>
+        </div>
+
+        <div>
+          <label class="font-semibold text-sm" for="customerAddress">Address</label>
+          <textarea id="customerAddress" name="customerAddress" rows="3" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" required></textarea>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="font-semibold text-sm" for="customerCity">City</label>
+            <input id="customerCity" name="customerCity" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" type="text" required />
+          </div>
+          <div>
+            <label class="font-semibold text-sm" for="deliveryNote">Delivery Note</label>
+            <input id="deliveryNote" name="deliveryNote" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" type="text" placeholder="Optional" />
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-headline text-xl font-bold">Payment Method</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+            <label class="rounded-2xl border border-emerald-200 p-3 flex items-center gap-2 cursor-pointer">
+              <input type="radio" name="paymentMethod" value="Cash on Delivery" checked />
+              <span>Cash on Delivery</span>
+            </label>
+            <label class="rounded-2xl border border-emerald-200 p-3 flex items-center gap-2 cursor-pointer">
+              <input type="radio" name="paymentMethod" value="Card on Delivery" />
+              <span>Card on Delivery</span>
+            </label>
+            <label class="rounded-2xl border border-emerald-200 p-3 flex items-center gap-2 cursor-pointer">
+              <input type="radio" name="paymentMethod" value="Bank Transfer" />
+              <span>Bank Transfer</span>
+            </label>
+          </div>
+        </div>
+
+        <button class="w-full py-3 rounded-full bg-emerald-700 text-white font-semibold hover:bg-emerald-800 transition-colors" type="submit">Place Order</button>
+      </form>
+
+      <aside class="lg:col-span-4">
+        <div class="rounded-3xl bg-white p-6 editorial-shadow sticky top-24">
+          <h2 class="font-headline text-2xl font-bold">Order Summary</h2>
+          <div id="checkoutSummary" class="mt-4"></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div class="md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[94%] glass-nav bg-white/90 rounded-full px-5 py-3 editorial-shadow z-50 flex justify-between">
+    <a href="index.html" class="mobile-nav-item"><span class="material-symbols-outlined">home</span><span>Home</span></a>
+    <a href="products.html" class="mobile-nav-item"><span class="material-symbols-outlined">storefront</span><span>Products</span></a>
+    <a href="cart.html" class="mobile-nav-item active"><span class="material-symbols-outlined">shopping_cart</span><span>Cart</span></a>
+    <a href="contact.html" class="mobile-nav-item"><span class="material-symbols-outlined">call</span><span>Contact</span></a>
+  </div>
+</body>
+</html>

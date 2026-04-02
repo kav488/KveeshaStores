@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Kaveesha Stores for grocery support and custom orders." />
+  <title>Contact | Kaveesha Stores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-background text-on-surface font-body">
+  <nav class="fixed top-0 w-full z-40 glass-nav bg-white/75 border-b border-emerald-900/5">
+    <div class="max-w-screen-2xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-headline font-extrabold text-xl md:text-2xl text-emerald-900">Kaveesha Stores</a>
+      <div class="hidden md:flex items-center gap-6 font-semibold text-zinc-700">
+        <a href="index.html" class="hover:text-emerald-700">Home</a>
+        <a href="products.html" class="hover:text-emerald-700">Products</a>
+        <a href="contact.html" class="text-emerald-800">Contact</a>
+      </div>
+      <a href="cart.html" class="relative p-2 rounded-full hover:bg-emerald-100 transition-colors" aria-label="View cart">
+        <span class="material-symbols-outlined">shopping_cart</span>
+        <span data-cart-count class="cart-badge">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="pt-24 max-w-screen-2xl mx-auto px-4 md:px-6 pb-24 md:pb-12">
+    <section class="mb-8" data-reveal>
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="contact-chip"><span class="material-symbols-outlined text-base">bolt</span>Fast replies</span>
+        <span class="contact-chip"><span class="material-symbols-outlined text-base">local_shipping</span>Islandwide delivery</span>
+        <span class="contact-chip"><span class="material-symbols-outlined text-base">inventory_2</span>Wholesale orders</span>
+      </div>
+      <h1 class="font-headline text-4xl md:text-5xl font-extrabold">Talk to Kaveesha Stores</h1>
+      <p class="text-zinc-700 mt-2 max-w-3xl">Need a monthly grocery bundle, shop supply restock, or quick delivery update? Reach us by call, WhatsApp, or message and our team will respond fast.</p>
+    </section>
+
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6" data-reveal>
+      <div class="lg:col-span-7 rounded-3xl contact-shell p-6 md:p-8 editorial-shadow">
+        <div class="mb-5">
+          <h2 class="font-headline text-2xl md:text-3xl font-bold text-zinc-900">Send a Message</h2>
+          <p class="text-zinc-700 mt-1">Share your requirement and we will contact you with pricing and availability.</p>
+        </div>
+        <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+          <div>
+            <label class="font-semibold text-sm" for="name">Name</label>
+            <input id="name" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" type="text" required />
+          </div>
+          <div>
+            <label class="font-semibold text-sm" for="phone">Phone</label>
+            <input id="phone" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" type="tel" required />
+          </div>
+          <div>
+            <label class="font-semibold text-sm" for="message">Message</label>
+            <textarea id="message" class="mt-1 w-full rounded-2xl border-emerald-200 focus:border-emerald-500 focus:ring-emerald-500" rows="5" placeholder="Ex: I need monthly rice, dhal, spices and delivery to Colombo 05" required></textarea>
+          </div>
+          <button class="px-8 py-3 rounded-full bg-emerald-700 text-white font-semibold hover:bg-emerald-800 transition-colors" type="submit">Send Message</button>
+        </form>
+      </div>
+      <div class="lg:col-span-5 rounded-3xl contact-panel p-6 md:p-8 editorial-shadow">
+        <h2 class="font-headline text-2xl font-bold">Contact Details</h2>
+        <p class="mt-2 text-emerald-100">Available every day for retail and wholesale support.</p>
+        <ul class="mt-5 space-y-3 text-emerald-100">
+          <li class="contact-detail-item">
+            <span class="material-symbols-outlined">call</span>
+            <div>
+              <p class="font-semibold text-white">Phone</p>
+              <a href="tel:+94714434478" class="hover:text-orange-100">+94 71 443 4478</a>
+            </div>
+          </li>
+          <li class="contact-detail-item">
+            <span class="material-symbols-outlined">chat</span>
+            <div>
+              <p class="font-semibold text-white">WhatsApp</p>
+              <a href="https://wa.me/94714434478" target="_blank" rel="noopener noreferrer" class="hover:text-orange-100">Message us instantly</a>
+            </div>
+          </li>
+          <li class="contact-detail-item">
+            <span class="material-symbols-outlined">mail</span>
+            <div>
+              <p class="font-semibold text-white">Email</p>
+              <a href="mailto:hello@kaveeshastores.com" class="hover:text-orange-100">hello@kaveeshastores.com</a>
+            </div>
+          </li>
+          <li class="contact-detail-item">
+            <span class="material-symbols-outlined">schedule</span>
+            <div>
+              <p class="font-semibold text-white">Opening Hours</p>
+              <p>Mon - Sun: 7:30 AM - 9:00 PM</p>
+            </div>
+          </li>
+          <li class="contact-detail-item">
+            <span class="material-symbols-outlined">location_on</span>
+            <div>
+              <p class="font-semibold text-white">Address</p>
+              <p>Main Street, Sri Lanka</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="contact-actions mt-5">
+          <a href="tel:+94714434478" class="contact-action-btn primary"><span class="material-symbols-outlined text-base">call</span>Call Now</a>
+          <a href="https://wa.me/94714434478" target="_blank" rel="noopener noreferrer" class="contact-action-btn secondary"><span class="material-symbols-outlined text-base">chat</span>WhatsApp</a>
+        </div>
+
+        <div class="mt-6 rounded-2xl bg-white/10 border border-white/20 p-4">
+          <h3 class="font-semibold text-white">Delivery Coverage</h3>
+          <p class="text-emerald-100 text-sm mt-1">Colombo and nearby areas with same-day options. Other areas delivered within 1-2 days.</p>
+        </div>
+
+        <div class="mt-4 rounded-2xl overflow-hidden h-44">
+          <img src="https://images.unsplash.com/photo-1529516544811-8f5f0f7f5d8a?auto=format&fit=crop&w=1000&q=80" alt="Sri Lankan street" class="w-full h-full object-cover" />
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div class="md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[94%] glass-nav bg-white/90 rounded-full px-5 py-3 editorial-shadow z-50 flex justify-between">
+    <a href="index.html" class="mobile-nav-item"><span class="material-symbols-outlined">home</span><span>Home</span></a>
+    <a href="products.html" class="mobile-nav-item"><span class="material-symbols-outlined">storefront</span><span>Products</span></a>
+    <a href="cart.html" class="mobile-nav-item"><span class="material-symbols-outlined">shopping_cart</span><span>Cart</span></a>
+    <a href="contact.html" class="mobile-nav-item active"><span class="material-symbols-outlined">call</span><span>Contact</span></a>
+  </div>
+</body>
+</html>
